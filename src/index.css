@@ -18,14 +18,20 @@ body{
     background-color: var(--bg);
     color: var(--text);
 }
-.p-yaxis-10{
-    padding: 185px 0;
+.p-top-10{
+    padding-top: 185px;
 }
 .m-top{
     margin-top: 120px;
 }
 .fs-7{
     font-size: 13px;
+}
+.font-size{
+    font-size: 64px !important;
+}
+.w-5{
+    width: 15%;
 }
 button{
     height: 56px;
@@ -74,7 +80,7 @@ html{
     position: relative;
 }
 .hero-section h1{
-    font-size: 64px;
+    font-size: 80px;
     font-weight: bolder;
 }
 .hero-section h3{
@@ -85,7 +91,7 @@ html{
     color: transparent;
 }
 .hero-section p{
-    max-width: 450px;
+    max-width: 580px;
     margin: auto;
     color: var(--text-secondary);
 }
@@ -105,6 +111,31 @@ html{
     position: absolute;
     top: 420px;
     left: 80%;
+}
+.hero-tag{
+    height: auto;
+    width: fit-content;
+    padding: 8px 36px;
+    margin: auto;
+    background: #ffffff10;
+    color: #FFFFFF !important; 
+    border-radius: 50px;
+    border: 3px solid transparent;
+    background: linear-gradient(var(--bg), var(--bg)) padding-box,
+                linear-gradient(125deg, var(--blue), var(--indigo), var(--green)) border-box;
+    position: absolute;
+    top: 120px;
+    right: 0;
+    font-weight: 700;
+}
+.hero-badge-element{
+    height: 16px;
+    width: 16px;
+    border-radius: 50%;
+    background: linear-gradient(to right, var(--blue), var(--indigo), var(--green));
+    top: 0;
+    left: 0;
+    z-index: 100;
 }
 
 /* About-section */
@@ -150,7 +181,7 @@ html{
 }
 .project-tag p{
     height: 36px;
-    width: 140px;
+    min-width: 140px;
     background: #ffffff10;
     border-radius: 50px;
     border: 3px solid transparent;
@@ -208,6 +239,9 @@ html{
 .contact-btn:hover{
     border: none;
     background: linear-gradient(-125deg, var(--blue), var(--indigo), var(--green));
+}
+.contact-links a:hover{
+    color: var(--green);
 }
 
 /* Footer-section */

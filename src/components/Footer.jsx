@@ -1,4 +1,6 @@
 import React from "react";
+import { BsGithub, BsLinkedin } from "react-icons/bs";
+import { FaEnvelope } from "react-icons/fa";
 
 const Footer = () => {
   return (
@@ -21,32 +23,36 @@ const Footer = () => {
             <br />
             <a href="#skills">Skills</a>
             <br />
-            <a href="#project">Project</a>
+            <a href="#project">Projects</a>
             <br />
           </div>
 
           <div className="col-md-3 mt-4 mt-md-0">
             <h6 className="fw-bold">Connect</h6>
-            <a
-              href="https://github.com/SriramKannanV"
-              target="_blank"
-              rel="noopener noreferre"
-            >
-              GitHub
-            </a>
-            <br />
-            <a
-              href="https://www.linkedin.com/in/sriram-kannan-v1101"
-              target="_blank"
-              rel="noopener noreferre"
-            >
-              LinkedIn
-            </a>
-            <br />
-            <a href="mailto:sriramkannanv@gmail.com?subject=Reaching out from your Portfolio!">
-              Email
-            </a>
-            <br />
+            <div className="d-flex gap-3 align-items-center">
+              <a
+                href="https://github.com/SriramKannanV"
+                target="_blank"
+                rel="noopener noreferre"
+                className="fs-4"
+              >
+                <BsGithub />
+              </a>
+              <a
+                href="https://www.linkedin.com/in/sriram-kannan-v1101"
+                target="_blank"
+                rel="noopener noreferre"
+                className="fs-4"
+              >
+                <BsLinkedin />
+              </a>
+              <a
+                className="fs-4"
+                href="mailto:sriramkannanv@gmail.com?subject=Reaching out from your Portfolio!"
+              >
+                <FaEnvelope />
+              </a>
+            </div>
           </div>
         </div>
 
