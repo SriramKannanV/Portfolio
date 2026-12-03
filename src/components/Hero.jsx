@@ -43,13 +43,6 @@ const Hero = () => {
             </a>
           </button>
         </div>
-
-        <div className="mt-4">
-          <p className="fs-7 hero-tag d-flex gap-2 align-center align-items-center">
-            <span className="hero-badge-element"></span>
-            Open to Opportunities
-          </p>
-        </div>
       </div>
       <div className="hero-element"></div>
       <div className="hero-element green d-none d-lg-block"></div>
